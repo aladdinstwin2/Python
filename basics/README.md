@@ -24,14 +24,23 @@ Running the code
 
 I wrote this code in Visual Studio Code, but any editor will work. You’ll need Python 3 installed either way. Download or clone this repository first.
 
+
 Option 1: VS Code
+
 Install the Python extension by Microsoft.
-Choose File → Open Folder and select the repository.
+
+Choose File, Open Folder and select the repository.
+
 Open a .py file and click the Run Python File button in the top-right corner.
+
 Option 2: Python 3 from a terminal
+
 
 Open a terminal in the file’s folder and run:
 
+
 python3 "file_name.py"
 
+
 On Windows, use python "file_name.py" or py "file_name.py".
+
