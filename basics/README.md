@@ -9,6 +9,7 @@ Extended exercises: exercises I updated or modified to make them more useful
 Small projects: projects from the course that put the concepts into practice
 
 Roadmap
+
 [ ] Complete the 12-hour Python course
 
 [ ] Attempt a Python certification
