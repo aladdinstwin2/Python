@@ -10,9 +10,13 @@ Small projects: projects from the course that put the concepts into practice
 
 Roadmap
 [ ] Complete the 12-hour Python course
+
 [ ] Attempt a Python certification
+
 [ ] Add the code I write while preparing for the certificate
+
 [ ] Add the certificate once earned
+
 [ ] Build an API project that brings these skills together
 
 Running the code
@@ -22,7 +26,7 @@ I wrote this code in Visual Studio Code, but any editor will work. You’ll need
 Option 1: VS Code
 Install the Python extension by Microsoft.
 Choose File → Open Folder and select the repository.
-Open a .py file and click the Run Python File button (▶) in the top-right corner.
+Open a .py file and click the Run Python File button in the top-right corner.
 Option 2: Python 3 from a terminal
 
 Open a terminal in the file’s folder and run:
